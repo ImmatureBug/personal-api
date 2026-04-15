@@ -38,6 +38,6 @@ The API will be available at http://localhost:3000
 http://54.226.60.86
 
 ## How I deployed it
-- Spun up an Ubuntu server on AWS EC2
-- Configured Nginx to forward traffic to the app
-- Used PM2 to keep the app running in the background
+1. I look up an Ubuntu server on AWS EC2.
+2. I configured the Nginx to forward traffic to the app.
+3. I actually used PM2 to keep the app running in the background.
